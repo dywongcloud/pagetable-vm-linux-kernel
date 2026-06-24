@@ -1,0 +1,19 @@
+SPDX-License-Identifier: GPL-2.0
+
+This project modifies the Linux kernel and is licensed under the terms of the
+GNU General Public License version 2, the same license as the Linux kernel.
+
+    This program is free software; you can redistribute it and/or modify it
+    under the terms of the GNU General Public License version 2 as published
+    by the Free Software Foundation.
+
+    This program is distributed in the hope that it will be useful, but
+    WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY
+    or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License
+    for more details.
+
+The patch in patches/ is derived from the PVM development tree
+(https://github.com/virt-pvm/linux, branch "pvm"), which is itself a
+derivative of the Linux kernel.  The full text of the GPL version 2 is
+available at https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt and in the
+COPYING file of any Linux kernel source tree.

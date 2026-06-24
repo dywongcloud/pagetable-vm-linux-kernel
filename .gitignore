@@ -1,0 +1,8 @@
+# build artifacts
+*.o
+/tests/logic_test
+/tests/syntax_test
+# fetched kernel tree / logs
+/work/
+*.log
+*.tar.gz
